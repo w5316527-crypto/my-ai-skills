@@ -19,6 +19,7 @@
 | `to-questionnaire` | Productivity | [查看备注](notes/to-questionnaire.md) | 将需要他人补充或裁定的信息差整理成结构清楚、方便回答的问卷。 |
 | `wait-what` | Productivity | [查看备注](notes/wait-what.md) | 在没听懂时补充缺失背景，用更简单且术语统一的方式重新解释。 |
 | `writing-for-agents` | Productivity | [查看备注](notes/writing-for-agents.md) | 指导编写结构清楚、按需加载、完成标准可核验的 AI 规则与技能文档。 |
+| `grill-with-docs` + `domain-modeling` | Engineering | [查看备注](notes/grill-with-docs.md) | 在追问方案的同时沉淀统一术语和关键决策，适合长期演进的项目。 |
 
 ## 来源与许可
 
