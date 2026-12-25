@@ -23,6 +23,7 @@
 | `wayfinder` | Engineering | [查看备注](notes/wayfinder.md) | 将跨会话、路线不清的大项目整理为决策地图，区分当前决策、未明确问题与范围外事项。 |
 | `retro` | Engineering | [查看备注](notes/retro.md) | 基于真实会话记录复盘助手环境，区分应补自动检查、应改规则与应精简的内容。 |
 | `prototype` | Engineering | [查看备注](notes/prototype.md) | 用可丢弃、可点击的原型验证业务状态模型或比较不同界面方案，再决定是否进入正式实现。 |
+| `diagnosing-bugs` | Engineering | [查看备注](notes/diagnosing-bugs.md) | 先建立能抓住具体故障的反馈回路，再最小化复现、验证假设、修复并回归。 |
 
 ## 来源与许可
 
