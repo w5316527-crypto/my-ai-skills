@@ -21,6 +21,7 @@
 | `writing-for-agents` | Productivity | [查看备注](notes/writing-for-agents.md) | 指导编写结构清楚、按需加载、完成标准可核验的 AI 规则与技能文档。 |
 | `grill-with-docs` + `domain-modeling` | Engineering | [查看备注](notes/grill-with-docs.md) | 在追问方案的同时沉淀统一术语和关键决策，适合长期演进的项目。 |
 | `wayfinder` | Engineering | [查看备注](notes/wayfinder.md) | 将跨会话、路线不清的大项目整理为决策地图，区分当前决策、未明确问题与范围外事项。 |
+| `retro` | Engineering | [查看备注](notes/retro.md) | 基于真实会话记录复盘助手环境，区分应补自动检查、应改规则与应精简的内容。 |
 
 ## 来源与许可
 
