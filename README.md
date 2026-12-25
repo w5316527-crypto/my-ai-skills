@@ -14,6 +14,7 @@
 | 技能 | 分类 | 中文备注 | 收录理由 |
 | --- | --- | --- | --- |
 | `grill-me` + `grilling` | Productivity | [查看备注](notes/grill-me.md) | 在动手前分轮澄清目标、边界与取舍，减少需求理解偏差。 |
+| `handoff` | Productivity | [查看备注](notes/handoff.md) | 将当前工作压缩成可续接的交接文档，适合长任务换窗口或更换助手。 |
 
 ## 来源与许可
 
