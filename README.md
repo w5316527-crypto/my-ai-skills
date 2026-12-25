@@ -15,6 +15,7 @@
 | --- | --- | --- | --- |
 | `grill-me` + `grilling` | Productivity | [查看备注](notes/grill-me.md) | 在动手前分轮澄清目标、边界与取舍，减少需求理解偏差。 |
 | `handoff` | Productivity | [查看备注](notes/handoff.md) | 将当前工作压缩成可续接的交接文档，适合长任务换窗口或更换助手。 |
+| `teach` | Productivity | [查看备注](notes/teach.md) | 围绕真实目标持续教学，保存学习进度，并通过短课程和练习促进长期掌握。 |
 
 ## 来源与许可
 
