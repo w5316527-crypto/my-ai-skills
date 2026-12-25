@@ -25,6 +25,7 @@
 | `prototype` | Engineering | [查看备注](notes/prototype.md) | 用可丢弃、可点击的原型验证业务状态模型或比较不同界面方案，再决定是否进入正式实现。 |
 | `diagnosing-bugs` | Engineering | [查看备注](notes/diagnosing-bugs.md) | 先建立能抓住具体故障的反馈回路，再最小化复现、验证假设、修复并回归。 |
 | `research` | Engineering | [查看备注](notes/research.md) | 依据一手资料开展调研，将逐项结论及来源整理成可保存、可回查的 Markdown 报告。 |
+| `tdd` | Engineering | [查看备注](notes/tdd.md) | 通过公开边界和独立预期，以先红后绿的小循环建立可靠行为测试。 |
 
 ## 来源与许可
 
