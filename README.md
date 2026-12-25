@@ -1,2 +1,22 @@
 # my-ai-skills
-精选 AI Agent Skills：逐项评审、中文备注与实践记录
+
+精选 AI Agent Skills：逐项评审、中文备注与实践记录。
+
+这里只保存逐项确认后收录的技能，不是上游仓库的完整镜像。
+
+## 仓库结构
+
+- `skills/`：保留上游原始技能文件与目录结构。
+- `notes/`：中文评审备注，记录用途、亮点、适用场景和本地化建议。
+
+## 已收录技能
+
+| 技能 | 分类 | 中文备注 | 收录理由 |
+| --- | --- | --- | --- |
+| `grill-me` + `grilling` | Productivity | [查看备注](notes/grill-me.md) | 在动手前分轮澄清目标、边界与取舍，减少需求理解偏差。 |
+
+## 来源与许可
+
+- 上游项目：[mattpocock/skills](https://github.com/mattpocock/skills)
+- 原始技能遵循 MIT License，版权与许可声明见 [LICENSE](LICENSE)。
+- 中文备注用于个人评审与后续适配，不代表上游已经包含这些建议。
