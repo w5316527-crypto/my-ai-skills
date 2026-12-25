@@ -40,4 +40,4 @@
 
 - 本仓库本次只新增 `wayfinder` 原文及配置。
 - `grilling`、`domain-modeling` 已在此前的 `grill-with-docs` 组中收录。
-- `research`、`prototype` 尚未单独评审收录；用户要求的本地 ZIP 为保持原始调用链完整而附带它们，不表示用户已决定收录这两个技能。
+- `prototype` 已随后单独评审并收录；`research` 尚未单独评审收录。用户要求的本地 ZIP 为保持原始调用链完整而附带两者，ZIP 中的依赖打包本身不替代逐项收录决定。
